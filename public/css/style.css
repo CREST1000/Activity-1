@@ -1,0 +1,10 @@
+body {
+    font-family: 'Lato', sans-serif;
+}
+
+.collection-card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
